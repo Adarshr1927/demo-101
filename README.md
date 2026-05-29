@@ -1,2 +1,2 @@
 # demo-101
-this is demo repo
+this is demo repository for github.
